@@ -18,7 +18,7 @@ WELCOME_TEXT = (
 INFO_TEXT = (
     "HOW TO USE\n\n"
     "Select post type from the button below.\n"
-    "Send your media or video with a caption.\n"
+    "Send your media, video, or text with a caption.\n"
     "Your post will be reviewed and published.\n\n"
     "RULES\n\n"
     "• No inappropriate content\n"
