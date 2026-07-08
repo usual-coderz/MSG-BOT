@@ -1,6 +1,7 @@
 import asyncio
 from pyrogram import Client, filters
 from pyrogram.types import Message
+from pyrogram.enums import ParseMode
 from config import Config
 from Nexa.database import db
 from Nexa.utils.keyboards import post_type_keyboard, back_keyboard
@@ -64,13 +65,42 @@ async def handle_media_post(client: Client, message: Message):
             await message.reply_text(text, reply_markup=back_keyboard())
         return
 
-    caption = message.caption or ""
+    # 👇 CAPTION MODIFICATION WITH HTML + BLOCKQUOTE 👇
+    user = message.from_user
+
+    # Build user mention using HTML
+    if user.username:
+        user_mention = f'<a href="https://t.me/{user.username}">@{user.username}</a>'
+    else:
+        full_name = f"{user.first_name or ''} {user.last_name or ''}".strip()
+        user_mention = f'<a href="tg://user?id={user.id}">{full_name}</a>'
+
+    # Build footer with blockquote
+    footer = (
+        f"\n\n<blockquote>"
+        f"—— {user_mention} ——\n"
+        f"Contact: @lRBEH\n"
+        f"Channel: @mrkter\n"
+        f"Group: @mrktgc"
+        f"</blockquote>"
+    )
+
+    # Original caption + footer
+    original_caption = message.caption or ""
+    caption = original_caption + footer
+    # 👆 CAPTION MODIFICATION ENDS HERE 👆
+
     db.add_post(user_id, post_type, file_id, caption, media_group_id)
 
     try:
         if media_group_id:
             await asyncio.sleep(1)
-        await message.copy(Config.TARGET_CHANNEL_ID, caption=caption)
+        # Send with HTML parse mode
+        await message.copy(
+            Config.TARGET_CHANNEL_ID,
+            caption=caption,
+            parse_mode=ParseMode.HTML
+        )
     except Exception as e:
         await message.reply_text(f"forward error: {e}")
 
