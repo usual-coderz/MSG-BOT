@@ -12,7 +12,7 @@ from Nexa.utils.texts import (
 
 
 @Client.on_message(
-    (filters.photo | filters.video | filters.document)
+    (filters.photo | filters.video | filters.document | filters.text)
     & filters.private
     & ~filters.command("start")
 )
@@ -28,7 +28,11 @@ async def handle_media_post(client: Client, message: Message):
     post_type = None
     media_group_id = message.media_group_id
 
-    if message.photo and expected_type == "media":
+    # Handle text posts
+    if message.text and expected_type == "text":
+        post_type = "text"
+    # Handle photo/media posts
+    elif message.photo and expected_type == "media":
         file_id = message.photo.file_id
         post_type = "media"
     elif message.video and expected_type == "video":
@@ -78,15 +82,19 @@ async def handle_media_post(client: Client, message: Message):
     # Build footer with blockquote
     footer = (
         f"\n\n<blockquote>"
-        f"—— {user_mention} ——\n"
+        f"Username: {user_mention}\n"
         f"Contact: @lRBEH\n"
         f"Channel: @mrkter\n"
         f"Group: @mrktgc"
         f"</blockquote>"
     )
 
-    # Original caption + footer
-    original_caption = message.caption or ""
+    # For text posts: message.text is the main content, no caption
+    if post_type == "text":
+        original_caption = message.text or ""
+    else:
+        original_caption = message.caption or ""
+
     caption = original_caption + footer
     # 👆 CAPTION MODIFICATION ENDS HERE 👆
 
@@ -95,12 +103,22 @@ async def handle_media_post(client: Client, message: Message):
     try:
         if media_group_id:
             await asyncio.sleep(1)
-        # Send with HTML parse mode
-        await message.copy(
-            Config.TARGET_CHANNEL_ID,
-            caption=caption,
-            parse_mode=ParseMode.HTML
-        )
+
+        # Send based on post type
+        if post_type == "text":
+            # Text post — send as a normal message
+            await client.send_message(
+                Config.TARGET_CHANNEL_ID,
+                text=caption,
+                parse_mode=ParseMode.HTML
+            )
+        else:
+            # Media/video post — copy with caption
+            await message.copy(
+                Config.TARGET_CHANNEL_ID,
+                caption=caption,
+                parse_mode=ParseMode.HTML
+            )
     except Exception as e:
         await message.reply_text(f"forward error: {e}")
 
