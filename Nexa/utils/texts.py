@@ -1,57 +1,69 @@
 WELCOME_TEXT = (
-    "── 𝖶 𝖤 𝖫 𝖢 𝖮 𝖬 𝖤 ──\n\n"
-    "𝗍𝗁𝗂𝗌 𝗂𝗌 𝗄𝗎𝗋𝗂𝗀𝗋𝖺𝗆 𝗉𝗈𝗌𝗍𝖾𝗋 𝖻𝗈𝗍\n\n"
-    "𝗉𝗅𝖾𝖺𝗌𝖾 𝗃𝗈𝗂𝗇 𝖺𝗅𝗅 𝖼𝗁𝖺𝗇𝗇𝖾𝗅𝗌 𝖻𝖾𝗅𝗈𝗐\n"
-    "𝗍𝗁𝖾𝗇 𝖼𝗅𝗂𝖼𝗄 '𝗂 𝗃𝗈𝗂𝗇𝖾𝖽'"
+    "╔════════════════════╗\n"
+    "    MRKTER POSTER BOT\n"
+    "╚════════════════════╝\n\n"
+    "This bot helps you access exclusive Telegram posts\n"
+    "by completing a quick channel verification.\n\n"
+    "Features:\n"
+    "• Instant Verification\n"
+    "• Fast & Easy Access\n"
+    "• 100% Free to Use\n"
+    "• Simple & Secure\n\n"
+    "Join all required channels below and tap\n"
+    "\"I Joined\" to continue.\n\n"
+    "Support: @REBTH\n"
+    "Channel: @mrkter"
 )
 
 INFO_TEXT = (
-    "── 𝖧 𝖮 𝖶  𝖳 𝖮  𝖴 𝖲 𝖤 ──\n\n"
-    "𝗌𝖾𝗅𝖾𝖼𝗍 𝗉𝗈𝗌𝗍 𝗍𝗒𝗉𝖾 𝖿𝗋𝗈𝗆 𝗍𝗁𝖾 𝖻𝗎𝗍𝗍𝗈𝗇 𝖻𝖾𝗅𝗈𝗐\n"
-    "𝗌𝖾𝗇𝖽 𝗒𝗈𝗎𝗋 𝗆𝖾𝖽𝗂𝖺 𝗈𝗋 𝗏𝗂𝖽𝖾𝗈 𝗐𝗂𝗍𝗁 𝖺 𝖼𝖺𝗉𝗍𝗂𝗈𝗇\n"
-    "𝗒𝗈𝗎𝗋 𝗉𝗈𝗌𝗍 𝗐𝗂𝗅𝗅 𝖻𝖾 𝗋𝖾𝗏𝗂𝖾𝗐𝖾𝖽 𝖺𝗇𝖽 𝗉𝗎𝖻𝗅𝗂𝗌𝗁𝖾𝖽\n\n"
-    "── 𝖱 𝖴 𝖫 𝖤 𝖲 ──\n\n"
-    "𝗇𝗈 𝗂𝗇𝖺𝗉𝗉𝗋𝗈𝗉𝗋𝗂𝖺𝗍𝖾 𝖼𝗈𝗇𝗍𝖾𝗇𝗍\n"
-    "𝗇𝗈 𝖼𝗈𝗉𝗒𝗋𝗂𝗀𝗁𝗍 𝗏𝗂𝗈𝗅𝖺𝗍𝗂𝗈𝗇\n"
-    "𝗆𝖺𝗑 𝟦 𝗉𝗈𝗌𝗍𝗌 𝗉𝖾𝗋 𝖽𝖺𝗒\n"
-    "𝟤𝟢 𝗆𝗂𝗇𝗎𝗍𝖾 𝖼𝗈𝗈𝗅𝖽𝗈𝗐𝗇 𝖻𝖾𝗍𝗐𝖾𝖾𝗇 𝗉𝗈𝗌𝗍𝗌\n\n"
-    "── 𝖫 𝖨 𝖬 𝖨 𝖳 𝖲 ──\n\n"
-    "𝗍𝗈𝖽𝖺𝗒 𝗋𝖾𝗆𝖺𝗂𝗇𝗂𝗇𝗀: {remaining}\n"
-    "𝗍𝗈𝗍𝖺𝗅 𝗍𝗈𝖽𝖺𝗒: {today_count}"
+    "HOW TO USE\n\n"
+    "Select post type from the button below.\n"
+    "Send your media or video with a caption.\n"
+    "Your post will be reviewed and published.\n\n"
+    "RULES\n\n"
+    "• No inappropriate content\n"
+    "• No copyright violation\n"
+    "• Max 4 posts per day\n"
+    "• 20 minute cooldown between posts\n\n"
+    "LIMITS\n\n"
+    "Today remaining: {remaining}\n"
+    "Total today: {today_count}"
 )
 
 POST_SUCCESS_TEXT = (
-    "── 𝖯 𝖮 𝖲 𝖳  𝖲 𝖴 𝖡 𝖬 𝖨 𝖳 𝖳 𝖤 𝖣 ──\n\n"
-    "𝗒𝗈𝗎𝗋 𝗉𝗈𝗌𝗍 𝗁𝖺𝗌 𝖻𝖾𝖾𝗇 𝗋𝖾𝖼𝖾𝗂𝗏𝖾𝖽\n"
-    "𝗂𝗍 𝗐𝗂𝗅𝗅 𝖻𝖾 𝗋𝖾𝗏𝗂𝖾𝗐𝖾𝖽 𝖺𝗇𝖽 𝗉𝗎𝖻𝗅𝗂𝗌𝗁𝖾𝖽 𝗌𝗁𝗈𝗋𝗍𝗅𝗒\n\n"
-    "𝗍𝗈𝖽𝖺𝗒 𝗉𝗈𝗌𝗍𝗌: {today_count} / {max_posts}"
+    "POST SUBMITTED\n\n"
+    "Your post has been received.\n"
+    "It will be reviewed and published shortly.\n\n"
+    "Today posts: {today_count} / {max_posts}"
 )
 
 COOLDOWN_TEXT = (
-    "── 𝖢 𝖮 𝖮 𝖫 𝖣 𝖮 𝖶 𝖭  𝖠 𝖢 𝖳 𝖨 𝖵 𝖤 ──\n\n"
-    "𝗉𝗅𝖾𝖺𝗌𝖾 𝗐𝖺𝗂𝗍 {minutes} 𝗆𝗂𝗇𝗎𝗍𝖾𝗌 𝖻𝖾𝖿𝗈𝗋𝖾 𝗇𝖾𝗑𝗍 𝗉𝗈𝗌𝗍\n\n"
-    "𝗍𝗈𝖽𝖺𝗒 𝗎𝗌𝖾𝖽: {today_count} / {max_posts}"
+    "COOLDOWN ACTIVE\n\n"
+    "Please wait {minutes} minutes before next post.\n\n"
+    "Today used: {today_count} / {max_posts}"
 )
 
 DAILY_LIMIT_TEXT = (
-    "── 𝖣 𝖠 𝖨 𝖫 𝖸  𝖫 𝖨 𝖬 𝖨 𝖳  𝖱 𝖤 𝖠 𝖢 𝖧 𝖤 𝖣 ──\n\n"
-    "𝗒𝗈𝗎 𝗁𝖺𝗏𝖾 𝗌𝗎𝖻𝗆𝗂𝗍𝗍𝖾𝖽 {max_posts} 𝗉𝗈𝗌𝗍𝗌 𝗍𝗈𝖽𝖺𝗒\n\n"
-    "𝗍𝗈 𝗎𝗇𝗅𝗈𝖼𝗄 𝗆𝗈𝗋𝖾 𝗌𝗁𝖺𝗋𝖾 𝗒𝗈𝗎𝗋 𝗋𝖾𝖿𝖾𝗋𝗋𝖺𝗅 𝗅𝗂𝗇𝗄\n"
-    "𝗍.𝗆𝖾/{bot_username}?𝗌𝗍𝖺𝗋𝗍=𝗋𝖾𝖿_{user_id}\n\n"
-    "𝗋𝖾𝖿𝖾𝗋𝗋𝖺𝗅𝗌: {referrals} / {required}"
+    "DAILY LIMIT REACHED\n\n"
+    "You have submitted {max_posts} posts today.\n\n"
+    "To unlock more, share your referral link:\n"
+    "t.me/{bot_username}?start=ref_{user_id}\n\n"
+    "Referrals: {referrals} / {required}"
 )
 
 NOT_JOINED_TEXT = (
-    "── 𝖠 𝖢 𝖢 𝖤 𝖲 𝖲  𝖱 𝖤 𝖰 𝖴 𝖨 𝖱 𝖤 𝖣 ──\n\n"
-    "𝗉𝗅𝖾𝖺𝗌𝖾 𝗃𝗈𝗂𝗇 𝖺𝗅𝗅 𝖼𝗁𝖺𝗇𝗇𝖾𝗅𝗌 𝖻𝖾𝖿𝗈𝗋𝖾 𝗉𝗋𝗈𝖼𝖾𝖾𝖽𝗂𝗇𝗀"
+    "ACCESS REQUIRED\n\n"
+    "Please join all channels before proceeding.\n\n"
+    "Support: @REBTH\n"
+    "Channel: @mrkter"
 )
 
 SELECT_TYPE_TEXT = (
-    "── 𝖲 𝖤 𝖫 𝖤 𝖢 𝖳  𝖯 𝖮 𝖲 𝖳  𝖳 𝖸 𝖯 𝖤 ──\n\n"
-    "𝖼𝗁𝗈𝗈𝗌𝖾 𝗈𝗇𝖾 𝗈𝖿 𝗍𝗁𝖾 𝗈𝗉𝗍𝗂𝗈𝗇𝗌 𝖻𝖾𝗅𝗈𝗐"
+    "SELECT POST TYPE\n\n"
+    "Choose one of the options below."
 )
 
 SEND_MEDIA_TEXT = (
-    "── 𝖲 𝖤 𝖭 𝖣  𝖸 𝖮 𝖴 𝖱  𝖯 𝖮 𝖲 𝖳 ──\n\n"
-    "𝗌𝖾𝗇𝖽 𝖺 {post_type} 𝗐𝗂𝗍𝗁 𝖺 𝖼𝖺𝗉𝗍𝗂𝗈𝗇"
+    "SEND YOUR POST\n\n"
+    "Send a {post_type} with a caption."
 )
