@@ -1,3 +1,5 @@
+import os
+import asyncio
 import logging
 from pyrogram import Client, idle
 
@@ -30,4 +32,12 @@ class NexaBot(Client):
 
 if __name__ == "__main__":
     from config import Config
-    NexaBot().run()
+
+    try:
+        loop = asyncio.get_event_loop()
+        bot = NexaBot()
+        loop.run_until_complete(bot.start())
+    except KeyboardInterrupt:
+        log.info("Bot stopped by user.")
+    except Exception as e:
+        log.error(f"Error: {e}")
