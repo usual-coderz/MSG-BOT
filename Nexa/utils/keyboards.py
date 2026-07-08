@@ -5,19 +5,19 @@ from config import Config
 def force_join_keyboard():
     buttons = []
     for i, link in enumerate(Config.FORCE_SUB_LINKS, 1):
-        buttons.append([InlineKeyboardButton(f"j o i n  {i}", url=link)])
-    buttons.append([InlineKeyboardButton("i  j o i n e d", callback_data="check_join")])
+        buttons.append([InlineKeyboardButton(f"𝗃𝗈𝗂𝗇  {i}", url=link)])
+    buttons.append([InlineKeyboardButton("𝗂  𝗃𝗈𝗂𝗇𝖾𝖽", callback_data="check_join")])
     return InlineKeyboardMarkup(buttons)
 
 
 def post_type_keyboard():
     return InlineKeyboardMarkup([
-        [InlineKeyboardButton("m e d i a  w i t h  t e x t", callback_data="post_media")],
-        [InlineKeyboardButton("v i d e o  w i t h  t e x t", callback_data="post_video")],
+        [InlineKeyboardButton("𝗆𝖾𝖽𝗂𝖺 𝗐𝗂𝗍𝗁 𝗍𝖾𝗑𝗍", callback_data="post_media")],
+        [InlineKeyboardButton("𝗏𝗂𝖽𝖾𝗈 𝗐𝗂𝗍𝗁 𝗍𝖾𝗑𝗍", callback_data="post_video")],
     ])
 
 
 def back_keyboard():
     return InlineKeyboardMarkup([
-        [InlineKeyboardButton("b a c k", callback_data="back_info")]
+        [InlineKeyboardButton("𝖻𝖺𝖼𝗄", callback_data="back_info")]
     ])
