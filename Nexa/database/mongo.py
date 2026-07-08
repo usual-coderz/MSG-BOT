@@ -59,7 +59,11 @@ class Database:
             {"user_id": user_id}, sort=[("created_at", -1)]
         )
         if last:
-            elapsed = (now - last["created_at"]).total_seconds()
+            last_time = last["created_at"]
+            # Ensure both are offset-aware
+            if last_time.tzinfo is None:
+                last_time = last_time.replace(tzinfo=timezone.utc)
+            elapsed = (now - last_time).total_seconds()
             if elapsed < Config.COOLDOWN_SECONDS:
                 wait = int(Config.COOLDOWN_SECONDS - elapsed)
                 return False, "cooldown", wait, today_count
