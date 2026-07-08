@@ -1,5 +1,5 @@
 from pyrogram import Client
-from pyrogram.types import ChatMemberStatus
+from pyrogram.enums import ChatMemberStatus
 from pyrogram.errors import UserNotParticipant
 from config import Config
 
