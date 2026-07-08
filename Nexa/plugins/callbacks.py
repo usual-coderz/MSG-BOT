@@ -51,7 +51,7 @@ async def back_info_cb(client: Client, cb: CallbackQuery):
         await cb.message.reply_text(text, reply_markup=post_type_keyboard())
 
 
-@Client.on_callback_query(filters.regex("^post_(media|video)$"))
+@Client.on_callback_query(filters.regex("^post_(media|video|text)$"))
 async def select_post_type_cb(client: Client, cb: CallbackQuery):
     joined = await is_user_joined_all(client, cb.from_user.id)
     if not joined:
@@ -92,7 +92,8 @@ async def select_post_type_cb(client: Client, cb: CallbackQuery):
             await cb.answer("daily limit reached", show_alert=True)
         return
 
-    post_type = "media" if "media" in cb.data else "video"
+    # Extract post type from callback data
+    post_type = cb.data.split("_")[1]  # "media", "video", or "text"
     await cb.message.delete()
 
     msg = await cb.message.reply_text(
