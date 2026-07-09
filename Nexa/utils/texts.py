@@ -1,69 +1,56 @@
 WELCOME_TEXT = (
     "╔════════════════════╗\n"
-    "    MRKTER POSTER BOT\n"
+    "    <emoji id=\"5328274099741906631\">⭐</emoji> MRKTER POSTER\n"
     "╚════════════════════╝\n\n"
-    "This bot helps you access exclusive Telegram posts\n"
-    "by completing a quick channel verification.\n\n"
-    "Features:\n"
-    "• Instant Verification\n"
-    "• Fast & Easy Access\n"
-    "• 100% Free to Use\n"
-    "• Simple & Secure\n\n"
-    "Join all required channels below and tap\n"
-    "\"I Joined\" to continue.\n\n"
-    "Support: @REBTH\n"
-    "Channel: @mrkter"
+    "Join channels & tap <emoji id=\"5263100277837446919\">✅</emoji> I Joined\n\n"
+    "<emoji id=\"5263100348574449935\">🆘</emoji> @REBTH\n"
+    "<emoji id=\"5263100349828819598\">📢</emoji> @mrkter"
 )
 
 INFO_TEXT = (
-    "HOW TO USE\n\n"
-    "Select post type from the button below.\n"
-    "Send your media, video, or text with a caption.\n"
-    "Your post will be reviewed and published.\n\n"
-    "RULES\n\n"
-    "• No inappropriate content\n"
-    "• No copyright violation\n"
-    "• Max 4 posts per day\n"
-    "• 20 minute cooldown between posts\n\n"
-    "LIMITS\n\n"
-    "Today remaining: {remaining}\n"
-    "Total today: {today_count}"
+    "<emoji id=\"5263100359499644426\">❓</emoji> HOW TO USE\n\n"
+    "Select type → Send media/video/text with caption\n"
+    "Your post will be reviewed & published.\n\n"
+    "<emoji id=\"5263100359985004899\">📜</emoji> RULES\n"
+    "<emoji id=\"5263100385180197591\">🚫</emoji> No inappropriate content\n"
+    "<emoji id=\"5263100385180197591\">🚫</emoji> No copyright violation\n"
+    "<emoji id=\"5263100277837446919\">✅</emoji> Max 4 posts/day\n"
+    "<emoji id=\"5263100334028882574\">⏱</emoji> 20 min cooldown\n\n"
+    "<emoji id=\"5263100321827668330\">📊</emoji> Remaining: {remaining} | Total: {today_count}"
 )
 
 POST_SUCCESS_TEXT = (
-    "POST SUBMITTED\n\n"
-    "Your post has been received.\n"
-    "It will be reviewed and published shortly.\n\n"
-    "Today posts: {today_count} / {max_posts}"
+    "<emoji id=\"5263100277837446919\">✅</emoji> POST SUBMITTED\n\n"
+    "Will be reviewed shortly.\n\n"
+    "<emoji id=\"5263100321827668330\">📊</emoji> {today_count}/{max_posts}"
 )
 
 COOLDOWN_TEXT = (
-    "COOLDOWN ACTIVE\n\n"
-    "Please wait {minutes} minutes before next post.\n\n"
-    "Today used: {today_count} / {max_posts}"
+    "<emoji id=\"5263100334028882574\">⏳</emoji> COOLDOWN\n\n"
+    "Wait {minutes} min\n\n"
+    "<emoji id=\"5263100321827668330\">📊</emoji> {today_count}/{max_posts}"
 )
 
 DAILY_LIMIT_TEXT = (
-    "DAILY LIMIT REACHED\n\n"
-    "You have submitted {max_posts} posts today.\n\n"
-    "To unlock more, share your referral link:\n"
-    "t.me/{bot_username}?start=ref_{user_id}\n\n"
-    "Referrals: {referrals} / {required}"
+    "<emoji id=\"5263100385180197591\">🚫</emoji> LIMIT REACHED\n\n"
+    "Share to unlock more:\n"
+    "<emoji id=\"5263100349211607745\">🔗</emoji> t.me/{bot_username}?start=ref_{user_id}\n\n"
+    "<emoji id=\"5263100359859863822\">👥</emoji> {referrals}/{required}"
 )
 
 NOT_JOINED_TEXT = (
-    "ACCESS REQUIRED\n\n"
-    "Please join all channels before proceeding.\n\n"
-    "Support: @REBTH\n"
-    "Channel: @mrkter"
+    "<emoji id=\"5263100385180197591\">🚫</emoji> ACCESS DENIED\n\n"
+    "Join all channels first.\n\n"
+    "<emoji id=\"5263100348574449935\">🆘</emoji> @REBTH\n"
+    "<emoji id=\"5263100349828819598\">📢</emoji> @mrkter"
 )
 
 SELECT_TYPE_TEXT = (
-    "SELECT POST TYPE\n\n"
-    "Choose one of the options below."
+    "<emoji id=\"5263100359499644426\">❓</emoji> SELECT TYPE\n\n"
+    "Choose below."
 )
 
 SEND_MEDIA_TEXT = (
-    "SEND YOUR POST\n\n"
-    "Send a {post_type} with a caption."
+    "<emoji id=\"5263100329458434122\">📤</emoji> SEND {post_type.upper()}\n\n"
+    "Send with a caption."
 )
