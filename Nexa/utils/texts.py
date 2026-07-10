@@ -51,6 +51,6 @@ SELECT_TYPE_TEXT = (
 )
 
 SEND_MEDIA_TEXT = (
-    "<emoji id=\"5875465628285931233\">📤</emoji> SEND {post_type.upper()}\n\n"
+    "<emoji id=\"5875465628285931233\">📤</emoji> SEND {post_type}\n\n"
     "Send with a caption."
 )
