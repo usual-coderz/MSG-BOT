@@ -46,11 +46,11 @@ NOT_JOINED_TEXT = (
 )
 
 SELECT_TYPE_TEXT = (
-    "<emoji id=\"5875465628285931233\">❓</emoji> SELECT TYPE\n\n"
+    "<emoji id=\"6181326329791650033\">❓</emoji> SELECT TYPE\n\n"
     "Choose below."
 )
 
 SEND_MEDIA_TEXT = (
-    "<emoji id=\"5875465628285931233\">📤</emoji> SEND {post_type}\n\n"
+    "<emoji id=\"6307807013510324297\">📤</emoji> SEND {post_type}\n\n"
     "Send with a caption."
 )
