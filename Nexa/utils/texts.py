@@ -11,12 +11,12 @@ INFO_TEXT = (
     "<emoji id=\"6107017202228009498\">❓</emoji> HOW TO USE\n\n"
     "Select type → Send media/video/text with caption\n"
     "Your post will be reviewed & published.\n\n"
-    "<emoji id=\"5427181942934088912\">📜</emoji> RULES\n"
-    "<emoji id=\"5875465628285931233\">🚫</emoji> No inappropriate content\n"
-    "<emoji id=\"5875465628285931233\">🚫</emoji> No copyright violation\n"
-    "<emoji id=\"5875465628285931233\">✅</emoji> Max 4 posts/day\n"
-    "<emoji id=\"5875465628285931233\">⏱</emoji> 20 min cooldown\n\n"
-    "<emoji id=\"5875465628285931233\">📊</emoji> Remaining: {remaining} | Total: {today_count}"
+    "<emoji id=\"5258071638628377037\">📜</emoji> RULES\n"
+    "<emoji id=\"5258071638628377037\">🚫</emoji> No inappropriate content\n"
+    "<emoji id=\"5258071638628377037\">🚫</emoji> No copyright violation\n"
+    "<emoji id=\"5258071638628377037\">✅</emoji> Max 4 posts/day\n"
+    "<emoji id=\"5258071638628377037\">⏱</emoji> 20 min cooldown\n\n"
+    "<emoji id=\"5258071638628377037\">📊</emoji> Remaining: {remaining} | Total: {today_count}"
 )
 
 POST_SUCCESS_TEXT = (
