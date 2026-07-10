@@ -97,7 +97,7 @@ async def select_post_type_cb(client: Client, cb: CallbackQuery):
     await cb.message.delete()
 
     msg = await cb.message.reply_text(
-        SEND_MEDIA_TEXT.format(post_type=post_type),
+        SEND_MEDIA_TEXT.format(post_type=post_type.upper()),
         reply_markup=back_keyboard(),
     )
 
