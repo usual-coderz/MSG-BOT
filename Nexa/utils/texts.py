@@ -8,7 +8,7 @@ WELCOME_TEXT = (
 )
 
 INFO_TEXT = (
-    "<emoji id=\"5366268406049820413\">❓</emoji> HOW TO USE\n\n"
+    "<emoji id=\"6107017202228009498\">❓</emoji> HOW TO USE\n\n"
     "Select type → Send media/video/text with caption\n"
     "Your post will be reviewed & published.\n\n"
     "<emoji id=\"5427181942934088912\">📜</emoji> RULES\n"
