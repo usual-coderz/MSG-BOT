@@ -82,9 +82,7 @@ async def handle_media_post(client: Client, message: Message):
     # Build footer with blockquote
     footer = (
         f"\n\n<blockquote>"
-        f"Username: {user_mention}\n"
-        f"Contact: @lRBEH\n"
-        f"Channel: @mrkter\n"
+        f"Ad by: {user_mention}\n"
         f"Group: @mrktgc"
         f"</blockquote>"
     )
