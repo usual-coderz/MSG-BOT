@@ -22,3 +22,13 @@ def back_keyboard():
     return InlineKeyboardMarkup([
         [InlineKeyboardButton("Back", callback_data="back_info")]
     ])
+
+
+# NEW
+def confirm_post_keyboard():
+    return InlineKeyboardMarkup([
+        [
+            InlineKeyboardButton("✅ Yes", callback_data="confirm_post"),
+            InlineKeyboardButton("❌ No", callback_data="cancel_post")
+        ]
+    ])
