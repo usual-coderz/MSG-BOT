@@ -1,5 +1,6 @@
 from pyrogram import Client, filters
 from pyrogram.types import CallbackQuery
+from pyrogram.enums import ParseMode
 from config import Config
 from Nexa.database import db
 from Nexa.utils.helpers import is_user_joined_all
@@ -105,3 +106,71 @@ async def select_post_type_cb(client: Client, cb: CallbackQuery):
         {"_id": user_id},
         {"$set": {"awaiting_post_type": post_type, "temp_msg_id": msg.id}},
     )
+
+
+@Client.on_callback_query(filters.regex("^confirm_post$"))
+async def confirm_post_cb(client: Client, cb: CallbackQuery):
+    user_id = cb.from_user.id
+    user = db.get_user(user_id)
+
+    pending = user.get("pending_post")
+    if not pending:
+        await cb.answer("No pending post!", show_alert=True)
+        return
+
+    try:
+        if pending["post_type"] == "text":
+            await client.send_message(
+                Config.TARGET_CHANNEL_ID,
+                pending["caption"],
+                parse_mode=ParseMode.HTML
+            )
+        else:
+            await client.send_cached_media(
+                Config.TARGET_CHANNEL_ID,
+                pending["file_id"],
+                caption=pending["caption"],
+                parse_mode=ParseMode.HTML
+            )
+
+        db.add_post(
+            user_id,
+            pending["post_type"],
+            pending["file_id"],
+            pending["caption"],
+            pending["media_group_id"]
+        )
+
+        db.users.update_one(
+            {"_id": user_id},
+            {
+                "$unset": {
+                    "pending_post": "",
+                    "awaiting_post_type": "",
+                    "temp_msg_id": ""
+                }
+            }
+        )
+
+        await cb.message.edit_text("✅ Your post has been published.")
+
+    except Exception as e:
+        await cb.message.edit_text(f"❌ Error:\n{e}")
+
+
+@Client.on_callback_query(filters.regex("^cancel_post$"))
+async def cancel_post_cb(client: Client, cb: CallbackQuery):
+    user_id = cb.from_user.id
+
+    db.users.update_one(
+        {"_id": user_id},
+        {
+            "$unset": {
+                "pending_post": "",
+                "awaiting_post_type": "",
+                "temp_msg_id": ""
+            }
+        }
+    )
+
+    await cb.message.edit_text("❌ Post cancelled.")
