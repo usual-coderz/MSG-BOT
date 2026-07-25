@@ -11,14 +11,12 @@ class Config:
     MONGO_URI = os.getenv("MONGO_URI", "mongodb://localhost:27017")
     DB_NAME = os.getenv("DB_NAME", "kurigram_poster_bot")
 
-TARGET_CHANNEL_ID = "@mrkter"
-
     FORCE_SUB_IDS = os.getenv("FORCE_SUB_IDS", "").split()
     FORCE_SUB_LINKS = os.getenv("FORCE_SUB_LINKS", "").split()
 
     ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "").split() if x.strip()]
 
-    TARGET_CHANNEL_ID = int(os.getenv("TARGET_CHANNEL_ID", 0))
+    TARGET_CHANNEL_ID = os.getenv("TARGET_CHANNEL_ID", "@mrkter")
 
     POSTER_WELCOME = os.getenv("POSTER_WELCOME")
     POSTER_INFO = os.getenv("POSTER_INFO")
